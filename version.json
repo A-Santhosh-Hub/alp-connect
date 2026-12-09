@@ -1,8 +1,8 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "2.10",
   "releasedAt": "2026-12-09",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "14.8 MB",
@@ -17,5 +17,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Settings App Updates screen, In-App APK Downloader & Package Installer (zero Chrome downloads), Dual GitHub + Supabase update check, and alpconnect://join?ref= deep-link auto-apply."
+  "notes": "Role-Based ALP IDs (Student, Coach, Teacher/Admin, Super Admin, Public), Auto Role Switch on ID activation & upgrade, and instant per-account local profile photo loading."
 }

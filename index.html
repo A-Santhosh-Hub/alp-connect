@@ -35,7 +35,7 @@
 
       <div class="topbar-actions">
         <a class="nav-pill-btn nav-pill-btn--ghost" href="https://a-santhosh-hub.github.io/in/" target="_blank" rel="noopener noreferrer">Santhosh A ↗</a>
-        <a class="nav-pill-btn nav-pill-btn--brand" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.9.apk">Get v2.9</a>
+        <a class="nav-pill-btn nav-pill-btn--brand" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.10.apk">Get v2.10</a>
       </div>
     </div>
   </header>
@@ -72,7 +72,7 @@
             <div class="status-card-body">
               <div class="status-card-top">
                 <span class="status-pill"><span class="dot-live" aria-hidden="true"></span> Testing &amp; QA Phase</span>
-                <span class="status-ver" id="status-version-text">v2.9 (Build 20)</span>
+                <span class="status-ver" id="status-version-text">v2.10 (Build 21)</span>
               </div>
               <div class="status-items">
                 <span>Built in <strong>5 Days</strong></span>
@@ -84,8 +84,8 @@
           </div>
 
           <div class="hero-actions">
-            <a class="btn-hero btn-hero--primary" id="download-apk-btn" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.9.apk">
-              <span id="hero-dl-label">2. Get APK v2.9 (14.8 MB)</span>
+            <a class="btn-hero btn-hero--primary" id="download-apk-btn" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.10.apk">
+              <span id="hero-dl-label">2. Get APK v2.10 (14.8 MB)</span>
             </a>
             <a class="btn-hero btn-hero--outline" id="open-app-btn" href="intent://open#Intent;scheme=alpconnect;package=com.alpastrology.alpconnect;end">
               1. I have ALP Connect
@@ -146,7 +146,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">App Footages (v2.9)</h2>
+            <h2 class="section-title">App Footages (v2.10)</h2>
             <p class="section-desc">Real captures from the Android device. Swipe horizontally or tap any screen to zoom.</p>
           </div>
         </div>
@@ -435,12 +435,44 @@
           </article>
         </div>
 
-        <h3 id="updates" class="updates-heading">Version Update Log (v1.1 → v2.9)</h3>
+        <h3 id="updates" class="updates-heading">Version Update Log (v1.1 → v2.10)</h3>
         <div class="release-list">
           <details class="release-item" name="releases" open>
             <summary class="release-summary">
               <span class="release-title-group">
-                <span class="ver-tag ver-tag--latest">v2.9 · Latest</span>
+                <span class="ver-tag ver-tag--latest">v2.10 · Latest</span>
+                <span>Role-Based ALP IDs, Auto Role Switch &amp; Instant Local Photo Cache</span>
+              </span>
+              <span class="release-date">2026-12-09 · 14.8 MB</span>
+            </summary>
+            <div class="release-body">
+              <div class="ba-grid" aria-label="Before and after changes for v2.10">
+                <div class="ba-row">
+                  <span class="ba-label">ALP ID Roles</span>
+                  <span class="ba-before">Before: Generated &amp; pasted IDs defaulted to Student role only</span>
+                  <span class="ba-after">After: Super Admin selects Student, Coach, Teacher/Admin, Super Admin, or Public per ID or Excel row</span>
+                </div>
+                <div class="ba-row">
+                  <span class="ba-label">Auto Role Switch</span>
+                  <span class="ba-before">Before: Required manual role editing in Users after activation or ID upgrade</span>
+                  <span class="ba-after">After: Role switches automatically on ID activation &amp; ALP ID upgrade (with toggle control)</span>
+                </div>
+                <div class="ba-row">
+                  <span class="ba-label">Profile Avatar</span>
+                  <span class="ba-before">Before: Default ALP logo flashed for 1–2s after re-login</span>
+                  <span class="ba-after">After: Per-UID local JPEG store paints each account's photo immediately with zero cross-account leak</span>
+                </div>
+              </div>
+              <ul>
+                <li>Built signed <code>v2.10</code> (Build <code>21</code>) with <code>schema_v26.sql</code> Role-Based ALP ID support.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="release-item" name="releases">
+            <summary class="release-summary">
+              <span class="release-title-group">
+                <span class="ver-tag">v2.9</span>
                 <span>Settings Auto-Update Installer &amp; Referral Deep-Link</span>
               </span>
               <span class="release-date">2026-12-09 · 14.8 MB</span>

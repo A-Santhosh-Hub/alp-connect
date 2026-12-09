@@ -11,8 +11,8 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.9` (`versionCode: 20`) — Released `2026-12-09`
-- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.8`)
+- **Latest Release:** `v2.10` (`versionCode: 21`) — Released `2026-12-09`
+- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.9`)
 - **Overall Status:** `72%` Core Built (`16%` QA Testing + `12%` Code & Speed Optimization remaining)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
 - **Zero-Cost Server & Native Stack:**
@@ -20,6 +20,16 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.9 → v2.10`)
+
+| Area | Before (`v2.9`) | After (`v2.10`) |
+| :--- | :--- | :--- |
+| **Role-Based ALP IDs** | Generated & pasted IDs defaulted to Student slots only | Super Admin assigns **Student**, **Coach**, **Teacher / Admin**, **Super Admin**, or **Public** on ID creation, Excel paste (`4`th column), and unused IDs |
+| **Auto Role Switch** | Needed manual **Users → Change role** after activation or ID upgrade | Account role switches automatically on ID activation & `admin_change_alp_id` upgrades (`schema_v26.sql`) |
+| **Local Profile Avatar** | Default ALP logo flashed 1–2s after re-login | Per-account (`uid`) local cache loads each account's photo immediately without leaking across account switches |
 
 ---
 
