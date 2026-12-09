@@ -50,7 +50,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 Share this portal URL with an optional teacher referral code attached:
 
 ```text
-https://<your-github-username>.github.io/<repo-name>/?ref=DRSP418
+https://github.com/A-Santhosh-Hub/alp-connect/?ref=DRSP418
 ```
 
 - **1. I have ALP Connect:** Passes `ref=DRSP418` straight into the installed app (`intent://join?ref=...`).
