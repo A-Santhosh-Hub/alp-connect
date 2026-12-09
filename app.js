@@ -178,17 +178,93 @@ async function loadVersionManifest() {
   if (statusVer) {
     statusVer.textContent = `v${activeManifest.versionName} (Build ${activeManifest.versionCode})`;
   }
+  const targetPct = Math.max(0, Math.min(100, Number(activeManifest.completionPercent) || 72));
+
   const pctEl = document.getElementById('overall-pct-text');
-  if (pctEl) {
-    pctEl.textContent = `${activeManifest.completionPercent}%`;
-  }
+  if (pctEl) pctEl.textContent = `${targetPct}%`;
+
   const progressPctEl = document.getElementById('progress-pct-text');
-  if (progressPctEl) {
-    progressPctEl.textContent = `${activeManifest.completionPercent}%`;
-  }
+  if (progressPctEl) progressPctEl.textContent = `${targetPct}%`;
+
+  const benchScoreEl = document.getElementById('bench-score-val');
+  if (benchScoreEl) benchScoreEl.innerHTML = `${targetPct}<small>%</small>`;
+
   const progressFillEl = document.getElementById('progress-meter-fill');
-  if (progressFillEl) {
-    progressFillEl.style.setProperty('--pct', `${activeManifest.completionPercent}%`);
+  if (progressFillEl) progressFillEl.style.setProperty('--pct', `${targetPct}%`);
+
+  animateRings(targetPct);
+}
+
+function animateRingElement(ringVisual, ringSr, labelEl, targetPct) {
+  if (!ringVisual) return;
+  if (ringSr) {
+    ringSr.setAttribute('value', String(targetPct));
+    ringSr.setAttribute('aria-valuetext', `${targetPct} percent core built`);
+  }
+
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const supportsAtProperty = typeof CSS !== 'undefined' && typeof CSS.registerProperty === 'function';
+
+  if (reduced) {
+    ringVisual.style.setProperty('--ring-val', String(targetPct));
+    if (labelEl) labelEl.textContent = `${targetPct}%`;
+    return;
+  }
+
+  ringVisual.style.setProperty('--ring-val', '0');
+  const duration = 950;
+  const start = performance.now();
+
+  if (supportsAtProperty) {
+    requestAnimationFrame(() => {
+      ringVisual.style.setProperty('--ring-val', String(targetPct));
+    });
+  }
+
+  function step(now) {
+    const t = Math.min(1, (now - start) / duration);
+    const eased = 1 - Math.pow(1 - t, 3);
+    const current = Math.round(targetPct * eased);
+    if (!supportsAtProperty) {
+      ringVisual.style.setProperty('--ring-val', String(targetPct * eased));
+    }
+    if (labelEl) labelEl.textContent = `${current}%`;
+    if (t < 1) {
+      requestAnimationFrame(step);
+    } else {
+      ringVisual.style.setProperty('--ring-val', String(targetPct));
+      if (labelEl) labelEl.textContent = `${targetPct}%`;
+    }
+  }
+  requestAnimationFrame(step);
+}
+
+function animateRings(targetPct) {
+  const heroRing = document.getElementById('hero-ring');
+  const heroSr = document.getElementById('hero-ring-sr');
+  const heroLabel = document.getElementById('overall-pct-text');
+  animateRingElement(heroRing, heroSr, heroLabel, targetPct);
+
+  const cardRing = document.getElementById('progress-ring');
+  const cardSr = document.getElementById('progress-ring-sr');
+  const cardLabel = document.getElementById('progress-pct-text');
+  if (!cardRing) return;
+
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            animateRingElement(cardRing, cardSr, cardLabel, targetPct);
+            obs.disconnect();
+          }
+        }
+      },
+      { threshold: 0.25 },
+    );
+    obs.observe(cardRing);
+  } else {
+    animateRingElement(cardRing, cardSr, cardLabel, targetPct);
   }
 }
 
