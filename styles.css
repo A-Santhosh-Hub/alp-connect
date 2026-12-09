@@ -931,9 +931,39 @@
 
   .meter-fill {
     block-size: 100%;
-    inline-size: var(--pct, 92%);
+    inline-size: var(--pct, 72%);
     background: linear-gradient(90deg, var(--brand) 0%, var(--saffron) 100%);
     border-radius: inherit;
+  }
+
+  .progress-split {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-block-start: 0.75rem;
+  }
+
+  .split-chip {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.24rem 0.62rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--divider);
+    background: var(--canvas);
+    color: var(--ink);
+  }
+
+  .split-chip--built {
+    background: var(--peach);
+    border-color: rgb(200 16 46 / 0.22);
+    color: var(--brand-dark);
+  }
+
+  .split-chip--qa {
+    background: var(--warning-soft);
+    border-color: rgb(180 83 9 / 0.2);
+    color: var(--warning);
   }
 
   .module-grid {
@@ -1170,6 +1200,13 @@
     font-size: 0.84rem;
     color: rgb(255 255 255 / 0.86);
     margin-block-start: 0.2rem;
+  }
+
+  .footer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
   }
 
   .dev-link-btn {

@@ -35,7 +35,7 @@
 
       <div class="topbar-actions">
         <a class="nav-pill-btn nav-pill-btn--ghost" href="https://a-santhosh-hub.github.io/in/" target="_blank" rel="noopener noreferrer">Santhosh A ↗</a>
-        <a class="nav-pill-btn nav-pill-btn--brand" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.8.apk">Get v2.8</a>
+        <a class="nav-pill-btn nav-pill-btn--brand" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.9.apk">Get v2.9</a>
       </div>
     </div>
   </header>
@@ -56,20 +56,20 @@
             Official ALP batch messenger, 1-step ALP ID login, and teacher referral desk — updates seamlessly without losing your login.
           </p>
 
-          <!-- Real Completion Status right beside the app visual & headline (great on 80% mobile screens) -->
-          <div class="status-bar" aria-label="Live release completion status">
-            <span class="status-pill"><span class="dot-live" aria-hidden="true"></span> Live Testing DB</span>
+          <!-- Presentation Completion Status right beside the app visual & headline -->
+          <div class="status-bar" aria-label="Build completion and testing status">
+            <span class="status-pill"><span class="dot-live" aria-hidden="true"></span> Testing &amp; QA Phase</span>
             <div class="status-items">
-              <span>Status: <strong id="overall-pct-text">92%</strong></span>
-              <span id="status-version-text">v2.8 (Build 19)</span>
+              <span>Status: <strong id="overall-pct-text">72%</strong></span>
+              <span id="status-version-text">v2.9 (Build 20)</span>
               <span>Built in <strong>5 Days</strong></span>
               <span><strong>₹0 Stack</strong></span>
             </div>
           </div>
 
           <div class="hero-actions">
-            <a class="btn-hero btn-hero--primary" id="download-apk-btn" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.8.apk">
-              <span id="hero-dl-label">2. Get APK v2.8 (14.8 MB)</span>
+            <a class="btn-hero btn-hero--primary" id="download-apk-btn" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.9.apk">
+              <span id="hero-dl-label">2. Get APK v2.9 (14.8 MB)</span>
             </a>
             <a class="btn-hero btn-hero--outline" id="open-app-btn" href="intent://open#Intent;scheme=alpconnect;package=com.alpastrology.alpconnect;end">
               1. I have ALP Connect
@@ -102,7 +102,7 @@
                   <span class="copy-tip" role="status"></span>
                 </span>
                 <div class="ref-link-row">
-                  Link: <code id="share-url-preview">https://a-santhosh-hub.github.io/in/</code>
+                  Link: <code id="share-url-preview">https://a-santhosh-hub.github.io/alp-connect/</code>
                 </div>
               </div>
             </details>
@@ -130,7 +130,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Live App Footages (v2.8)</h2>
+            <h2 class="section-title">App Footages (v2.9)</h2>
             <p class="section-desc">Real captures from the Android device. Swipe horizontally or tap any screen to zoom.</p>
           </div>
         </div>
@@ -295,21 +295,26 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Honest Completion &amp; Update History</h2>
-            <p class="section-desc">Verified codebase progress across 30 Kotlin files, 26 SQL schemas, and 17 builds in 5 days.</p>
+            <h2 class="section-title">Build Completion &amp; Update History</h2>
+            <p class="section-desc">72% core build completed in 5 days across 30 Kotlin files &amp; 26 SQL schemas — remaining 28% is dedicated to QA testing and performance optimization.</p>
           </div>
         </div>
 
         <div class="progress-wrap">
           <div class="progress-top">
             <div>
-              <h3>Production Readiness (v2.8)</h3>
-              <p class="section-desc progress-sub">Core Android flows built &amp; tested on real hardware.</p>
+              <h3>Core Build Progress (v2.9)</h3>
+              <p class="section-desc progress-sub">Core modules built; multi-device testing, referral verification &amp; speed optimization in progress.</p>
             </div>
-            <div class="progress-pct">92%</div>
+            <div class="progress-pct" id="progress-pct-text">72%</div>
           </div>
-          <div class="meter-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Overall readiness 92 percent">
-            <div class="meter-fill" style="--pct: 92%;"></div>
+          <div class="meter-track" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Overall core completion 72 percent">
+            <div class="meter-fill" id="progress-meter-fill" style="--pct: 72%;"></div>
+          </div>
+          <div class="progress-split" aria-label="Completion split across build, testing, and optimization">
+            <span class="split-chip split-chip--built">72% Core Built (5 Days)</span>
+            <span class="split-chip split-chip--qa">16% Device &amp; Role QA Testing</span>
+            <span class="split-chip">12% Code &amp; Speed Optimization</span>
           </div>
         </div>
 
@@ -317,58 +322,90 @@
           <article class="module-item">
             <div class="module-head">
               <h3>Auth &amp; Session Restore</h3>
-              <span class="pct-pill pct-pill--done">100%</span>
+              <span class="pct-pill pct-pill--done">85%</span>
             </div>
-            <p class="module-desc">1-step ALP ID login, Keep-Login auto-restore across updates, 0% → 100% profile meter.</p>
+            <p class="module-desc">1-step ALP ID login &amp; Keep-Login built; multi-account switch QA &amp; edge-case checks remaining (15%).</p>
           </article>
 
           <article class="module-item">
             <div class="module-head">
               <h3>Batches, Chat &amp; FCM</h3>
-              <span class="pct-pill pct-pill--done">100%</span>
+              <span class="pct-pill pct-pill--done">80%</span>
             </div>
-            <p class="module-desc">Realtime batch &amp; direct messaging, polls, reactions, media limits &amp; offline cache.</p>
+            <p class="module-desc">Messaging, polls &amp; push alerts built; media compression, battery &amp; network optimization remaining (20%).</p>
           </article>
 
           <article class="module-item">
             <div class="module-head">
               <h3>ALP Office &amp; Excel</h3>
-              <span class="pct-pill pct-pill--done">100%</span>
+              <span class="pct-pill pct-pill--pending">75%</span>
             </div>
-            <p class="module-desc">ID series generator, prefix batches, coach groups, YouTube feed, and Tamil i18n.</p>
+            <p class="module-desc">ID series generator &amp; Excel tools built; Tamil i18n sweep &amp; large-sheet speed optimization remaining (25%).</p>
           </article>
 
           <article class="module-item">
             <div class="module-head">
               <h3>Teacher Referrals (v25)</h3>
-              <span class="pct-pill pct-pill--pending">90%</span>
+              <span class="pct-pill pct-pill--pending">55%</span>
             </div>
-            <p class="module-desc">v2.8 APK UI live; run <code>schema_v25.sql</code> in Supabase SQL Editor to activate RPCs.</p>
+            <p class="module-desc">App picker UI ready; <code>schema_v25.sql</code> DB activation &amp; end-to-end referral QA testing remaining (45%).</p>
           </article>
 
           <article class="module-item">
             <div class="module-head">
               <h3>GitHub Release Portal</h3>
-              <span class="pct-pill pct-pill--done">100%</span>
+              <span class="pct-pill pct-pill--pending">75%</span>
             </div>
-            <p class="module-desc">Mobile-first APK page, <code>version.json</code>, swipeable screenshots &amp; <code>?ref=</code> routing.</p>
+            <p class="module-desc">Hosted on <a href="https://github.com/A-Santhosh-Hub/alp-connect" target="_blank" rel="noopener noreferrer">A-Santhosh-Hub/alp-connect</a>; cross-browser mobile QA &amp; release checks remaining (25%).</p>
           </article>
 
           <article class="module-item">
             <div class="module-head">
-              <h3>In-App Installer Update</h3>
-              <span class="pct-pill pct-pill--pending">65%</span>
+              <h3>In-App Updater &amp; Speed</h3>
+              <span class="pct-pill pct-pill--pending">62%</span>
             </div>
-            <p class="module-desc">Update banner live; next step adds in-app APK package installer &amp; deep link receiver.</p>
+            <p class="module-desc">Settings Package Installer &amp; local cache built; Android 11–15 OEM testing &amp; APK optimization remaining (38%).</p>
           </article>
         </div>
 
-        <h3 id="updates" class="updates-heading">Version Update Log (v1.1 → v2.8)</h3>
+        <h3 id="updates" class="updates-heading">Version Update Log (v1.1 → v2.9)</h3>
         <div class="release-list">
           <details class="release-item" name="releases" open>
             <summary class="release-summary">
               <span class="release-title-group">
-                <span class="ver-tag ver-tag--latest">v2.8 · Latest</span>
+                <span class="ver-tag ver-tag--latest">v2.9 · Latest</span>
+                <span>Settings Auto-Update Installer &amp; Referral Deep-Link</span>
+              </span>
+              <span class="release-date">2026-12-09 · 14.8 MB</span>
+            </summary>
+            <div class="release-body">
+              <div class="ba-grid" aria-label="Before and after changes for v2.9">
+                <div class="ba-row">
+                  <span class="ba-label">App Updates</span>
+                  <span class="ba-before">Before: Sent users out to browser &amp; no Settings update screen</span>
+                  <span class="ba-after">After: Settings → App updates downloads APK inside app &amp; opens Package Installer</span>
+                </div>
+                <div class="ba-row">
+                  <span class="ba-label">Update Check</span>
+                  <span class="ba-before">Before: Needed manual Supabase admin push only</span>
+                  <span class="ba-after">After: Auto-checks GitHub version.json + Supabase app_settings together</span>
+                </div>
+                <div class="ba-row">
+                  <span class="ba-label">Website ?ref=</span>
+                  <span class="ba-before">Before: "I have ALP Connect" lacked app-side deep-link handler</span>
+                  <span class="ba-after">After: alpconnect://join?ref= auto-applies teacher code cleanly inside the app</span>
+                </div>
+              </div>
+              <ul>
+                <li>Built and verified signed <code>v2.9</code> (Build <code>20</code>) in-place update on real Android hardware.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="release-item" name="releases">
+            <summary class="release-summary">
+              <span class="release-title-group">
+                <span class="ver-tag">v2.8</span>
                 <span>Seamless Update Login, Update Banner &amp; Teacher Referral Auto-Batch</span>
               </span>
               <span class="release-date">2026-12-09 · 14.8 MB</span>
@@ -445,9 +482,14 @@
         <div class="footer-brand">ALP Connect · Official Portal</div>
         <div class="footer-meta">Developed by <strong>Santhosh A</strong> · ₹0 Stack: Kotlin Compose, Supabase &amp; Firebase FCM</div>
       </div>
-      <a class="dev-link-btn" href="https://a-santhosh-hub.github.io/in/" target="_blank" rel="noopener noreferrer">
-        Santhosh A Portfolio ↗
-      </a>
+      <div class="footer-actions">
+        <a class="dev-link-btn" href="https://github.com/A-Santhosh-Hub/alp-connect" target="_blank" rel="noopener noreferrer">
+          GitHub Repo ↗
+        </a>
+        <a class="dev-link-btn" href="https://a-santhosh-hub.github.io/in/" target="_blank" rel="noopener noreferrer">
+          Santhosh A Portfolio ↗
+        </a>
+      </div>
     </div>
   </footer>
 </body>

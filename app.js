@@ -1,10 +1,10 @@
 const manifestDefaults = {
-  versionCode: 19,
-  versionName: '2.8',
+  versionCode: 20,
+  versionName: '2.9',
   releasedAt: '2026-12-09',
   apkUrl: './ALP-Connect.apk',
   apkSizeMb: '14.8 MB',
-  completionPercent: 92,
+  completionPercent: 72,
   buildDays: 5,
 };
 
@@ -181,6 +181,14 @@ async function loadVersionManifest() {
   const pctEl = document.getElementById('overall-pct-text');
   if (pctEl) {
     pctEl.textContent = `${activeManifest.completionPercent}%`;
+  }
+  const progressPctEl = document.getElementById('progress-pct-text');
+  if (progressPctEl) {
+    progressPctEl.textContent = `${activeManifest.completionPercent}%`;
+  }
+  const progressFillEl = document.getElementById('progress-meter-fill');
+  if (progressFillEl) {
+    progressFillEl.style.setProperty('--pct', `${activeManifest.completionPercent}%`);
   }
 }
 

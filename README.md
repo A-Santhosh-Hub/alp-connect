@@ -8,15 +8,28 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ## Live Portal & Latest Build
 
-- **Latest Release:** `v2.8` (`versionCode: 19`) — Released `2026-12-09`
-- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.7`)
-- **Overall Status:** `92%` Production Readiness (`Live Testing DB`)
+- **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
+- **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
+- **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
+- **Latest Release:** `v2.9` (`versionCode: 20`) — Released `2026-12-09`
+- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.8`)
+- **Overall Status:** `72%` Core Built (`16%` QA Testing + `12%` Code & Speed Optimization remaining)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.8 → v2.9`)
+
+| Area | Before (`v2.8`) | After (`v2.9`) |
+| :--- | :--- | :--- |
+| **In-App Updates** | Update banner opened browser URL; no dedicated Settings update screen | **Settings → App updates** downloads APK inside the app (`0% → 100%`) & opens Android Package Installer directly |
+| **Update Sources** | Single manual Supabase setting push | Dual auto-check from **GitHub `version.json`** + **Supabase `app_settings`** (picks highest version) |
+| **Referral Deep-Link** | Website `?ref=` passed intent without app-side receiver | `alpconnect://join?ref=CODE` auto-captures and applies referral inside ALP Connect |
 
 ---
 
@@ -32,16 +45,18 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ---
 
-## Module Completion Status (`92%`)
+## Module Completion Status (`72% Core Built · 28% Testing & Optimization`)
 
-| Module | Status | Notes |
-| :--- | :--- | :--- |
-| Auth & Session Auto-Restore | **100%** | 1-step ALP ID activate, Keep-Login auto-restore, 0% → 100% profile meter |
-| Batches, Chat & FCM Push | **100%** | Realtime groups & DMs, polls, reactions, media limits, offline cache |
-| ALP Office & Excel Tools | **100%** | ID series generator, prefix auto-batches, coach groups, YouTube feed, Tamil UI |
-| Teacher Referrals (`v25`) | **90%** | Android `v2.8` UI complete; run `schema_v25.sql` in Supabase SQL Editor |
-| GitHub Release Portal | **100%** | Mobile-first portal, `version.json`, swipeable footages & `?ref=` links |
-| In-App Installer & Play Store | **65%** | Banner live; next phase wires in-app APK package installer & deep links |
+| Module | Completed | Remaining Focus |
+| :--- | :---: | :--- |
+| Auth & Session Auto-Restore | **85%** | Multi-account switch QA & edge-case checks (`15%`) |
+| Batches, Chat & FCM Push | **80%** | Media compression, battery & network optimization (`20%`) |
+| ALP Office & Excel Tools | **75%** | Tamil i18n sweep & large-sheet speed optimization (`25%`) |
+| Teacher Referrals (`v25`) | **55%** | `schema_v25.sql` DB activation & end-to-end QA (`45%`) |
+| GitHub Release Portal | **75%** | Cross-browser mobile QA & release checks (`25%`) |
+| In-App Updater & Speed | **62%** | Android 11–15 OEM testing & APK size/speed optimization (`38%`) |
+
+> **Split Summary (`100%` Total Scope):** `72%` Core Features Built (`5 Days`) + `16%` QA & Device Testing + `12%` Performance & Code Optimization.
 
 ---
 
@@ -50,7 +65,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 Share this portal URL with an optional teacher referral code attached:
 
 ```text
-https://<your-github-username>.github.io/<repo-name>/?ref=DRSP418
+https://a-santhosh-hub.github.io/alp-connect/?ref=DRSP418
 ```
 
 - **1. I have ALP Connect:** Passes `ref=DRSP418` straight into the installed app (`intent://join?ref=...`).
