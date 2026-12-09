@@ -11,8 +11,8 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.10` (`versionCode: 21`) — Released `2026-12-09`
-- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.9`)
+- **Latest Release:** `v2.11` (`versionCode: 22`) — Released `2026-12-09`
+- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.10`)
 - **Overall Status:** `72%` Core Built (`16%` QA Testing + `12%` Code & Speed Optimization remaining)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
 - **Zero-Cost Server & Native Stack:**
@@ -20,6 +20,15 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.10 → v2.11`)
+
+| Area | Before (`v2.10`) | After (`v2.11`) |
+| :--- | :--- | :--- |
+| **Super Admin Batch Auto-Join** | Batches created by Teachers or Admins did not automatically add Super Admin to `chat_members` | PostgreSQL trigger (`schema_v27.sql`) auto-joins every Super Admin as Batch Admin to every batch (new & existing) |
+| **Coach Batch Creation** | Coaches could not create batches on the Batches tab | Coaches, Teachers & Admins can create batches, and Super Admin automatically joins with full management rights |
 
 ---
 

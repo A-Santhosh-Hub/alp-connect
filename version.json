@@ -1,8 +1,8 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 21,
-  "versionName": "2.10",
+  "versionCode": 22,
+  "versionName": "2.11",
   "releasedAt": "2026-12-09",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "14.8 MB",
@@ -17,5 +17,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Role-Based ALP IDs (Student, Coach, Teacher/Admin, Super Admin, Public), Auto Role Switch on ID activation & upgrade, and instant per-account local profile photo loading."
+  "notes": "Super Admin auto-joins every batch created by any Coach, Teacher, or Admin with full admin rights (schema_v27.sql), plus Coach New Batch creation."
 }
