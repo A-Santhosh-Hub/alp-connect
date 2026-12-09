@@ -1,0 +1,17 @@
+{
+  "appName": "ALP Connect",
+  "packageId": "com.alpastrology.alpconnect",
+  "versionCode": 19,
+  "versionName": "2.8",
+  "releasedAt": "2026-12-09",
+  "apkUrl": "./ALP-Connect.apk",
+  "apkSizeMb": "14.8 MB",
+  "completionPercent": 92,
+  "buildDays": 5,
+  "startDate": "2026-12-04",
+  "developer": {
+    "name": "Santhosh A",
+    "url": "https://a-santhosh-hub.github.io/in/"
+  },
+  "notes": "Seamless Keep-Login auto-restore across APK updates, In-App Update alerts + Super Admin publisher, Teacher Active Referral Batch picker, 1-tap Referrer prompt, Universal ALP ID Upgrade, and In-Place Batch Rename."
+}

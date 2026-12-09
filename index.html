@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALP Connect — Official Release Hub &amp; Live App Portal</title>
+  <meta name="description" content="Download ALP Connect Android APK, view real app screenshots, track build completion, and join teacher batches cleanly. Built by Santhosh A.">
+  <link rel="icon" type="image/png" href="./assets/alp-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@500;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <a class="brand-mark" href="#top">
+          <img class="brand-logo" src="./assets/alp-logo.png" alt="ALP Connect logo" width="36" height="36">
+          <span class="brand-wordmark">ALP Connect</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#footages">App Footages</a></li>
+            <li><a class="nav-link" href="#stack">Zero-Cost Tools</a></li>
+            <li><a class="nav-link" href="#progress">Status</a></li>
+            <li><a class="nav-link" href="#updates">Releases</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="nav-pill-btn nav-pill-btn--ghost" href="https://a-santhosh-hub.github.io/in/" target="_blank" rel="noopener noreferrer">Santhosh A ↗</a>
+        <a class="nav-pill-btn nav-pill-btn--brand" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.8.apk">Get v2.8</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Mobile-First Compact Hero: Logo + Short Line + Real Status + Real App Screen Visuals -->
+    <section class="hero" id="top">
+      <div class="hero-watermark" aria-hidden="true">ALP CONNECT</div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-app-head">
+            <img class="hero-logo-lg" src="./assets/alp-logo.png" alt="ALP Connect official lotus emblem" width="56" height="56">
+            <h1 class="hero-title"><span class="hero-title-accent">ALP Connect</span></h1>
+          </div>
+
+          <p class="hero-lead">
+            Official ALP batch messenger, 1-step ALP ID login, and teacher referral desk — updates seamlessly without losing your login.
+          </p>
+
+          <!-- Real Completion Status right beside the app visual & headline (great on 80% mobile screens) -->
+          <div class="status-bar" aria-label="Live release completion status">
+            <span class="status-pill"><span class="dot-live" aria-hidden="true"></span> Live Testing DB</span>
+            <div class="status-items">
+              <span>Status: <strong id="overall-pct-text">92%</strong></span>
+              <span id="status-version-text">v2.8 (Build 19)</span>
+              <span>Built in <strong>5 Days</strong></span>
+              <span><strong>₹0 Stack</strong></span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn-hero btn-hero--primary" id="download-apk-btn" data-apk-download href="./ALP-Connect.apk" download="ALP-Connect-v2.8.apk">
+              <span id="hero-dl-label">2. Get APK v2.8 (14.8 MB)</span>
+            </a>
+            <a class="btn-hero btn-hero--outline" id="open-app-btn" href="intent://open#Intent;scheme=alpconnect;package=com.alpastrology.alpconnect;end">
+              1. I have ALP Connect
+            </a>
+          </div>
+
+          <!-- Smart Referral Box: Shows Active Code if ?ref= exists, OR clean guidance if NO code was sent -->
+          <div class="ref-box" id="ref-box">
+            <div class="ref-active-row" id="ref-active-row" hidden>
+              <span>Teacher Code: <span class="ref-code-pill" id="ref-code-display"></span></span>
+              <div class="ref-active-actions">
+                <span class="copy">
+                  <button type="button" class="btn-copy" command="--copy" commandfor="ref-code-display" aria-label="Copy referral code">Copy code</button>
+                  <span class="copy-tip" role="status"></span>
+                </span>
+                <button type="button" class="btn-xs" id="ref-clear-btn">Clear</button>
+              </div>
+            </div>
+
+            <details id="ref-no-code">
+              <summary class="ref-disclosure-summary">
+                No referral link? You can pick your teacher inside the app after login.
+              </summary>
+              <div class="ref-tester-row">
+                <label for="ref-preview-input">Code:</label>
+                <input id="ref-preview-input" class="ref-input" type="text" placeholder="e.g. DRSP418" autocomplete="off">
+                <button type="button" class="btn-xs" id="ref-sample-btn">Try DRSP418</button>
+                <span class="copy">
+                  <button type="button" class="btn-copy" command="--copy-ref-url" commandfor="share-url-preview" aria-label="Copy shareable invite URL">Copy invite link</button>
+                  <span class="copy-tip" role="status"></span>
+                </span>
+                <div class="ref-link-row">
+                  Link: <code id="share-url-preview">https://a-santhosh-hub.github.io/in/</code>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <p class="hero-helper" id="download-notice">
+            Updating over v2.0–v2.7? Tap <strong>Update</strong> — never uninstall, so chats &amp; login stay saved.
+          </p>
+        </div>
+
+        <!-- Visible Mobile First-Screen App Previews (login + home immediately visible on phones!) -->
+        <div class="hero-visual">
+          <button type="button" class="hero-phone hero-phone--main" data-zoom data-caption="1-Step Activate with ALP ID &amp; Keep Login" aria-label="Preview Activate login screen">
+            <img src="./assets/screen-activate.png" alt="ALP Connect 1-Step Activate with ALP ID mobile screen" width="1080" height="2400" fetchpriority="high">
+          </button>
+          <button type="button" class="hero-phone hero-phone--side" data-zoom data-caption="ALP Office Studio &amp; Auto-Referral Batch" aria-label="Preview ALP Office screen">
+            <img src="./assets/screen-office.png" alt="ALP Office Studio and Referral Batch picker screen" width="1080" height="2400" fetchpriority="high">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Play-Store Style Swipeable App Footages Strip (ideal for 80% mobile visitors!) -->
+    <section class="section" id="footages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Live App Footages (v2.8)</h2>
+            <p class="section-desc">Real captures from the Android device. Swipe horizontally or tap any screen to zoom.</p>
+          </div>
+        </div>
+
+        <div class="footage-scroller" role="region" aria-label="Swipeable app screenshots">
+          <article class="footage-card">
+            <button type="button" class="footage-btn" data-zoom data-caption="1-Step Activate + Encrypted Keep-Login">
+              <img src="./assets/screen-activate.png" alt="Activate with ALP ID and Keep me logged in screen" width="1080" height="2400">
+            </button>
+            <h3 class="footage-title">1-Step Activate</h3>
+            <p class="footage-note">Type ALP ID once &amp; enter with auto-saved encrypted login.</p>
+          </article>
+
+          <article class="footage-card">
+            <button type="button" class="footage-btn" data-zoom data-caption="Home &amp; 0% → 100% Profile Completion Meter">
+              <img src="./assets/screen-home.png" alt="Home screen showing 16% profile completion meter" width="1080" height="2400">
+            </button>
+            <h3 class="footage-title">Profile 0% → 100%</h3>
+            <p class="footage-note">Complete photo, name, referrer &amp; password step by step.</p>
+          </article>
+
+          <article class="footage-card">
+            <button type="button" class="footage-btn" data-zoom data-caption="ALP Office · Auto-Referral Batch Selector">
+              <img src="./assets/screen-office.png" alt="ALP Office with DRSP418 invite code and Auto-Referral Batch" width="1080" height="2400">
+            </button>
+            <h3 class="footage-title">Teacher Desk &amp; Referrals</h3>
+            <p class="footage-note">Switch active monthly referral batch in 1 tap.</p>
+          </article>
+
+          <article class="footage-card">
+            <button type="button" class="footage-btn" data-zoom data-caption="Upgrade Universal ALP ID (Basic → Advanced)">
+              <img src="./assets/screen-upgrade-id.png" alt="Change or Upgrade Universal ALP ID sheet" width="1080" height="2400">
+            </button>
+            <h3 class="footage-title">ALP ID Upgrade</h3>
+            <p class="footage-note">Move Basic → Advanced while keeping referrals &amp; chats.</p>
+          </article>
+
+          <article class="footage-card">
+            <button type="button" class="footage-btn" data-zoom data-caption="Batch Info · In-Place Rename &amp; Prefix Sync">
+              <img src="./assets/screen-batch-info.png" alt="Batch info screen with rename batch and referral batch switch" width="1080" height="2400">
+            </button>
+            <h3 class="footage-title">Rename &amp; Prefix Sync</h3>
+            <p class="footage-note">Rename batches cleanly without disrupting students.</p>
+          </article>
+
+          <article class="footage-card">
+            <button type="button" class="footage-btn" data-zoom data-caption="Direct, Public &amp; Batch Chats">
+              <img src="./assets/screen-chats.png" alt="Chats list for Super Admin showing batches and direct messages" width="1080" height="2400">
+            </button>
+            <h3 class="footage-title">Real-Time Chats</h3>
+            <p class="footage-note">Instant offline LocalStore load + live Supabase sync.</p>
+          </article>
+        </div>
+
+        <!-- Compact Visual Flow Cards with Embedded Phone Previews -->
+        <div class="bento-visual-grid bento-visual-grid--spaced">
+          <article class="vb-card vb-card--ice">
+            <div>
+              <h3>AES-Encrypted Keep-Login</h3>
+              <p>Credentials stay encrypted in Android KeyStore. Updates never log active users out.</p>
+            </div>
+            <button type="button" class="vb-thumb" data-zoom data-caption="Keep-Login Credential Security">
+              <img src="./assets/screen-activate.png" alt="Keep login preview" width="1080" height="2400">
+            </button>
+          </article>
+
+          <article class="vb-card vb-card--peach">
+            <div>
+              <h3>Zero-Mix Monthly Referrals</h3>
+              <p>Referred students join only the teacher's chosen monthly or Basic/Advanced batch.</p>
+            </div>
+            <button type="button" class="vb-thumb" data-zoom data-caption="Auto-Referral Batch Selection">
+              <img src="./assets/screen-office.png" alt="Auto-Referral batch preview" width="1080" height="2400">
+            </button>
+          </article>
+
+          <article class="vb-card vb-card--sky">
+            <div>
+              <h3>Universal ID Continuity</h3>
+              <p>Upgrading Basic → Advanced IDs preserves history, password, and teacher credit.</p>
+            </div>
+            <button type="button" class="vb-thumb" data-zoom data-caption="Upgrade ALP ID Dialog">
+              <img src="./assets/screen-upgrade-id.png" alt="ID upgrade preview" width="1080" height="2400">
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zero-Cost Server & Real-Time Build Tools Section -->
+    <section class="section section--tinted" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Zero-Cost Server &amp; Native Tools</h2>
+            <p class="section-desc">
+              Built end-to-end on ₹0 free-tier cloud infrastructure and official Android tooling — zero paid SaaS subscriptions or web wrappers.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-deck">
+          <article class="stack-card stack-card--crimson">
+            <div>
+              <div class="stack-kicker">₹0 Free-Tier Server</div>
+              <h3>Supabase Platform</h3>
+              <p>Managed PostgreSQL, Row-Level Security, Auth sessions, WebSockets Realtime, and media Storage.</p>
+            </div>
+            <div class="stack-tags">
+              <span class="stack-tag">Auth</span>
+              <span class="stack-tag">Postgrest</span>
+              <span class="stack-tag">Realtime</span>
+              <span class="stack-tag">Storage</span>
+            </div>
+          </article>
+
+          <article class="stack-card stack-card--saffron">
+            <div>
+              <div class="stack-kicker">Native Android UI</div>
+              <h3>Kotlin &amp; Compose</h3>
+              <p>Pure native UI using Jetpack Compose, Material 3 components, and Coil media caching.</p>
+            </div>
+            <div class="stack-tags">
+              <span class="stack-tag">Kotlin</span>
+              <span class="stack-tag">Compose</span>
+              <span class="stack-tag">Material 3</span>
+              <span class="stack-tag">Coil</span>
+            </div>
+          </article>
+
+          <article class="stack-card stack-card--emerald">
+            <div>
+              <div class="stack-kicker">₹0 Alerts &amp; Sync</div>
+              <h3>Firebase FCM &amp; Ktor</h3>
+              <p>Instant push wakeups even when closed, backed by Ktor OkHttp and local JSON offline cache.</p>
+            </div>
+            <div class="stack-tags">
+              <span class="stack-tag">Firebase FCM</span>
+              <span class="stack-tag">Ktor Client</span>
+              <span class="stack-tag">LocalStore</span>
+            </div>
+          </article>
+
+          <article class="stack-card stack-card--slate">
+            <div>
+              <div class="stack-kicker">Hardware Crypto &amp; Hosting</div>
+              <h3>Keystore &amp; GitHub</h3>
+              <p>Hardware AES-256 GCM credential lock, consistent <code>alp-release.jks</code> signing, and ₹0 GitHub Pages.</p>
+            </div>
+            <div class="stack-tags">
+              <span class="stack-tag">KeyStore</span>
+              <span class="stack-tag">Gradle 9.8</span>
+              <span class="stack-tag">GitHub Pages</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Completion & PS5-Style Release History -->
+    <section class="section" id="progress">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Honest Completion &amp; Update History</h2>
+            <p class="section-desc">Verified codebase progress across 30 Kotlin files, 26 SQL schemas, and 17 builds in 5 days.</p>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-top">
+            <div>
+              <h3>Production Readiness (v2.8)</h3>
+              <p class="section-desc progress-sub">Core Android flows built &amp; tested on real hardware.</p>
+            </div>
+            <div class="progress-pct">92%</div>
+          </div>
+          <div class="meter-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Overall readiness 92 percent">
+            <div class="meter-fill" style="--pct: 92%;"></div>
+          </div>
+        </div>
+
+        <div class="module-grid">
+          <article class="module-item">
+            <div class="module-head">
+              <h3>Auth &amp; Session Restore</h3>
+              <span class="pct-pill pct-pill--done">100%</span>
+            </div>
+            <p class="module-desc">1-step ALP ID login, Keep-Login auto-restore across updates, 0% → 100% profile meter.</p>
+          </article>
+
+          <article class="module-item">
+            <div class="module-head">
+              <h3>Batches, Chat &amp; FCM</h3>
+              <span class="pct-pill pct-pill--done">100%</span>
+            </div>
+            <p class="module-desc">Realtime batch &amp; direct messaging, polls, reactions, media limits &amp; offline cache.</p>
+          </article>
+
+          <article class="module-item">
+            <div class="module-head">
+              <h3>ALP Office &amp; Excel</h3>
+              <span class="pct-pill pct-pill--done">100%</span>
+            </div>
+            <p class="module-desc">ID series generator, prefix batches, coach groups, YouTube feed, and Tamil i18n.</p>
+          </article>
+
+          <article class="module-item">
+            <div class="module-head">
+              <h3>Teacher Referrals (v25)</h3>
+              <span class="pct-pill pct-pill--pending">90%</span>
+            </div>
+            <p class="module-desc">v2.8 APK UI live; run <code>schema_v25.sql</code> in Supabase SQL Editor to activate RPCs.</p>
+          </article>
+
+          <article class="module-item">
+            <div class="module-head">
+              <h3>GitHub Release Portal</h3>
+              <span class="pct-pill pct-pill--done">100%</span>
+            </div>
+            <p class="module-desc">Mobile-first APK page, <code>version.json</code>, swipeable screenshots &amp; <code>?ref=</code> routing.</p>
+          </article>
+
+          <article class="module-item">
+            <div class="module-head">
+              <h3>In-App Installer Update</h3>
+              <span class="pct-pill pct-pill--pending">65%</span>
+            </div>
+            <p class="module-desc">Update banner live; next step adds in-app APK package installer &amp; deep link receiver.</p>
+          </article>
+        </div>
+
+        <h3 id="updates" class="updates-heading">Version Update Log (v1.1 → v2.8)</h3>
+        <div class="release-list">
+          <details class="release-item" name="releases" open>
+            <summary class="release-summary">
+              <span class="release-title-group">
+                <span class="ver-tag ver-tag--latest">v2.8 · Latest</span>
+                <span>Seamless Update Login, Update Banner &amp; Teacher Referral Auto-Batch</span>
+              </span>
+              <span class="release-date">2026-12-09 · 14.8 MB</span>
+            </summary>
+            <div class="release-body">
+              <div class="ba-grid" aria-label="Before and after changes for v2.8">
+                <div class="ba-row">
+                  <span class="ba-label">Login &amp; Updates</span>
+                  <span class="ba-before">Before: Update or expired token asked users to log in again</span>
+                  <span class="ba-after">After: Auto-restores Keep-Login silently with zero re-login</span>
+                </div>
+                <div class="ba-row">
+                  <span class="ba-label">Update Alerts</span>
+                  <span class="ba-before">Before: Manual APK forwarding across WhatsApp chats</span>
+                  <span class="ba-after">After: In-app update banner + single GitHub version portal</span>
+                </div>
+                <div class="ba-row">
+                  <span class="ba-label">Referrals &amp; IDs</span>
+                  <span class="ba-before">Before: Fixed batch names &amp; manual referral sorting</span>
+                  <span class="ba-after">After: Auto-Referral batch picker, 1-tap popup, ID upgrade &amp; batch rename</span>
+                </div>
+              </div>
+              <ul>
+                <li>Verified debug &amp; signed release APKs (<code>v2.8</code>, <code>14.8 MB</code>) installed on live Android hardware.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="release-item" name="releases">
+            <summary class="release-summary">
+              <span class="release-title-group">
+                <span class="ver-tag">v2.7</span>
+                <span>1-Step Activate, Join ALP &amp; Profile Completion Meter</span>
+              </span>
+              <span class="release-date">2026-12-07 · 14.7 MB</span>
+            </summary>
+            <div class="release-body">
+              <ul>
+                <li>Simplified onboarding around primary 1-step ALP ID activation plus secondary Login &amp; Join ALP.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="release-item" name="releases">
+            <summary class="release-summary">
+              <span class="release-title-group">
+                <span class="ver-tag">v1.1 – v2.6</span>
+                <span>Core Batch Messenger, Office Studio, Arena &amp; Tamil UI</span>
+              </span>
+              <span class="release-date">2026-12-04 – 2026-12-07</span>
+            </summary>
+            <div class="release-body">
+              <ul>
+                <li>Shipped 15 builds across 4 days adding ALP Office, Coach groups, Horoscope Arena, Excel import &amp; bilingual Tamil UI.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="preview-dialog" id="screen-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <strong id="dialog-title">App Preview</strong>
+      <button type="button" class="dialog-close" id="dialog-close-btn">Close</button>
+    </div>
+    <img class="dialog-img" id="dialog-img" src="./assets/screen-activate.png" alt="Expanded app screenshot" width="1080" height="2400">
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">ALP Connect · Official Portal</div>
+        <div class="footer-meta">Developed by <strong>Santhosh A</strong> · ₹0 Stack: Kotlin Compose, Supabase &amp; Firebase FCM</div>
+      </div>
+      <a class="dev-link-btn" href="https://a-santhosh-hub.github.io/in/" target="_blank" rel="noopener noreferrer">
+        Santhosh A Portfolio ↗
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
