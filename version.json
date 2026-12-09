@@ -1,14 +1,14 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 22,
-  "versionName": "2.11",
+  "versionCode": 23,
+  "versionName": "2.12",
   "releasedAt": "2026-12-09",
   "apkUrl": "./ALP-Connect.apk",
-  "apkSizeMb": "14.8 MB",
-  "completionPercent": 72,
-  "testingPercent": 16,
-  "optimizationPercent": 12,
+  "apkSizeMb": "14.9 MB",
+  "completionPercent": 75,
+  "testingPercent": 14,
+  "optimizationPercent": 11,
   "buildDays": 5,
   "startDate": "2026-12-04",
   "repository": "https://github.com/A-Santhosh-Hub/alp-connect",
@@ -17,5 +17,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Super Admin auto-joins every batch created by any Coach, Teacher, or Admin with full admin rights (schema_v27.sql), plus Coach New Batch creation."
+  "notes": "Clean WhatsApp-style People directory UI with role group headers, full-width names, aligned badges & deduplicated batch summaries."
 }

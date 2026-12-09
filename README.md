@@ -11,15 +11,24 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.11` (`versionCode: 22`) — Released `2026-12-09`
-- **APK File:** `./ALP-Connect.apk` (`14.8 MB`, signed for in-place updates over `v2.0 – v2.10`)
-- **Overall Status:** `72%` Core Built (`16%` QA Testing + `12%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.12` (`versionCode: 23`) — Released `2026-12-09`
+- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.11`)
+- **Overall Status:** `75%` Core Built (`14%` QA Testing + `11%` Code & Speed Optimization remaining)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.11 → v2.12`)
+
+| Area | Before (`v2.11`) | After (`v2.12`) |
+| :--- | :--- | :--- |
+| **People Row Layout** | Inline role badge clipped names & zigzagged horizontally | Clean WhatsApp-style 3-line structure: full-width name, vertically aligned Role + monospace ALP ID pills, deduplicated batch summary |
+| **Section Grouping** | Flat mixed list of staff/members | Clean grouped role section headers (`Super Admins`, `Teachers`, `Coaches`, `Students`) with inset hairline dividers |
 
 ---
 
@@ -64,18 +73,18 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ---
 
-## Module Completion Status (`72% Core Built · 28% Testing & Optimization`)
+## Module Completion Status (`75% Core Built · 25% Testing & Optimization`)
 
 | Module | Completed | Remaining Focus |
 | :--- | :---: | :--- |
-| Auth & Session Auto-Restore | **85%** | Multi-account switch QA & edge-case checks (`15%`) |
-| Batches, Chat & FCM Push | **80%** | Media compression, battery & network optimization (`20%`) |
-| ALP Office & Excel Tools | **75%** | Tamil i18n sweep & large-sheet speed optimization (`25%`) |
-| Teacher Referrals (`v25`) | **55%** | `schema_v25.sql` DB activation & end-to-end QA (`45%`) |
-| GitHub Release Portal | **75%** | Cross-browser mobile QA & release checks (`25%`) |
-| In-App Updater & Speed | **62%** | Android 11–15 OEM testing & APK size/speed optimization (`38%`) |
+| Auth & Session Auto-Restore | **88%** | Multi-account switch QA & edge-case checks (`12%`) |
+| Batches, People & FCM Push | **84%** | Clean People UI live; media compression & battery optimization (`16%`) |
+| ALP Office & Excel Tools | **78%** | Tamil i18n sweep & large-sheet speed optimization (`22%`) |
+| Teacher Referrals (`v25`) | **58%** | `schema_v25.sql` DB activation & end-to-end QA (`42%`) |
+| GitHub Release Portal | **78%** | Cross-browser mobile QA & release checks (`22%`) |
+| In-App Updater & Speed | **64%** | Android 11–15 OEM testing & APK size/speed optimization (`36%`) |
 
-> **Split Summary (`100%` Total Scope):** `72%` Core Features Built (`5 Days`) + `16%` QA & Device Testing + `12%` Performance & Code Optimization.
+> **Split Summary (`100%` Total Scope):** `75%` Core Features Built (`5 Days`) + `14%` QA & Device Testing + `11%` Performance & Code Optimization.
 
 ---
 
