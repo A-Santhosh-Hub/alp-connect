@@ -1,13 +1,13 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 33,
-  "versionName": "2.22",
+  "versionCode": 34,
+  "versionName": "2.23",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "15.0 MB",
-  "completionPercent": 84,
-  "testingPercent": 7,
+  "completionPercent": 85,
+  "testingPercent": 6,
   "optimizationPercent": 9,
   "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Public Members Excel UI & Lead Actions: fixed button alignment (no vertical wrapping), balanced 7-column swipeable spreadsheet grid, status filter pills (Waiting / Admitted / No Referrer), 1-tap Copy All Numbers, and Call / WhatsApp / Admit Lead sheet (v2.22 / Build 33)."
+  "notes": "Super Admin ALP IDs & Batches Excel Studio: fixed stacked/wrapped role pills on long IDs (Cards View), added live holder name lookup, Cards <-> 7-column Excel Sheet toggle, Batch/Prefix/Status/Role filter pills, Download/Save Server/Share CSV export for both ALP IDs and Batches, bulk Copy Free/All, and tap-to-act ID Quick Actions (v2.23 / Build 34)."
 }

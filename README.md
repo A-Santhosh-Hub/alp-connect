@@ -11,16 +11,25 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.22` (`versionCode: 33`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.21`)
-- **Overall Status:** `84%` Core Built (`7%` QA Testing + `9%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.23` (`versionCode: 34`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.22`)
+- **Overall Status:** `85%` Core Built (`6%` QA Testing + `9%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
-- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `22` releases shipped)
+- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `23` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.22 → v2.23`)
+
+| Area | Before (`v2.22`) | After (`v2.23`) |
+| :--- | :--- | :--- |
+| **ALP IDs Cards & Alignment** | Long IDs (`ALP2026SA001/003`) crushed role tags vertically and showed "Unassigned" on registered IDs | Fixed non-colliding **ID + Status** header + single-line **Role + Batch** chips + live holder name lookup |
+| **ALP IDs & Batches Excel Studio** | ALP IDs & Batches had no CSV export card, no Excel table grid, and no ID quick actions sheet | Added People's Excel-style **Total/Free/Registered** tiles, **Cards ↔ 7-column Excel Sheet** toggle, series filters, **Download/Save/Share CSV** for both **ALP IDs** & **Batches**, and tap-to-act **ID Quick Actions** |
 
 ---
 
