@@ -11,8 +11,8 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.14` (`versionCode: 25`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.13`)
+- **Latest Release:** `v2.15` (`versionCode: 26`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.14`)
 - **Overall Status:** `78%` Core Built (`12%` QA Testing + `10%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
@@ -21,6 +21,15 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.14 → v2.15`)
+
+| Area | Before (`v2.14`) | After (`v2.15`) |
+| :--- | :--- | :--- |
+| **Batch Info & Add Members** | Home Chats & People showed profile pictures, while Batch Info members & Add Students fell back to letter initials | Restored `avatar_path` in `batch_members()` + unified WhatsApp-style user photo cache + searchable Add Members photo picker (`schema_v30.sql`) |
+| **Message Info & Sub-Screens** | Reader rows showed no timestamps or missing photos across Message Info, Reactions, Class List, and Batch Pickers | Message Info renders circular avatars, Role badges & read times; Class List, Starred, Leaderboard & By Batch reuse the unified photo cache |
 
 ---
 
