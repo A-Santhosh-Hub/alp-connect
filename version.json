@@ -1,14 +1,15 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 24,
-  "versionName": "2.13",
-  "releasedAt": "2026-12-09",
+  "versionCode": 25,
+  "versionName": "2.14",
+  "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "14.9 MB",
-  "completionPercent": 75,
-  "testingPercent": 14,
-  "optimizationPercent": 11,
+  "completionPercent": 78,
+  "testingPercent": 12,
+  "optimizationPercent": 10,
+  "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
   "startDate": "2026-12-04",
   "repository": "https://github.com/A-Santhosh-Hub/alp-connect",
@@ -17,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Strict group-joining isolation (only Super Admin joins all batches; Admins/Teachers & Coaches stay isolated in their own groups) + Super Admin live ON/OFF toggles for Coach, Teacher, and Student group creation (schema_v28.sql)."
+  "notes": "Confirmed cross-batch isolation + shared 6-character Join Code access for Admins/Coaches/Teachers (only Super Admin auto-joins all batches automatically), bumped portal tracker to 78% Android build with iOS Port marked Planned (Not started yet), and built v2.14 (schema_v29.sql)."
 }

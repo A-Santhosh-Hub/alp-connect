@@ -11,15 +11,25 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.13` (`versionCode: 24`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.12`)
-- **Overall Status:** `75%` Core Built (`14%` QA Testing + `11%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.14` (`versionCode: 25`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.13`)
+- **Overall Status:** `78%` Core Built (`12%` QA Testing + `10%` Code & Speed Optimization remaining)
+- **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.13 → v2.14`)
+
+| Area | Before (`v2.13`) | After (`v2.14`) |
+| :--- | :--- | :--- |
+| **Shared Join-Code Access** | Coaches/Admins stayed strictly isolated with no code entry path inside the Batches UI | Only **Super Admin** auto-joins all batches automatically; **Admins, Coaches & Teachers** join a specific group when given its copied 6-character **Join Code** (`schema_v29.sql`) |
+| **Portal Tracker & iOS Roadmap** | `75%` Android build status without an explicit iOS platform indicator | Raised portal to **`78%`** Android completion (`12%` QA + `10%` Optimization) and added an **iOS Port · Not started yet** roadmap card next to `78%` |
 
 ---
 
@@ -82,18 +92,18 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ---
 
-## Module Completion Status (`75% Core Built · 25% Testing & Optimization`)
+## Module Completion Status (`78% Core Built · 22% Testing & Optimization · iOS Planned`)
 
 | Module | Completed | Remaining Focus |
 | :--- | :---: | :--- |
-| Auth & Session Auto-Restore | **88%** | Multi-account switch QA & edge-case checks (`12%`) |
-| Batches, People & FCM Push | **84%** | Clean People UI live; media compression & battery optimization (`16%`) |
-| ALP Office & Excel Tools | **78%** | Tamil i18n sweep & large-sheet speed optimization (`22%`) |
-| Teacher Referrals (`v25`) | **58%** | `schema_v25.sql` DB activation & end-to-end QA (`42%`) |
-| GitHub Release Portal | **78%** | Cross-browser mobile QA & release checks (`22%`) |
-| In-App Updater & Speed | **64%** | Android 11–15 OEM testing & APK size/speed optimization (`36%`) |
+| Auth & Session Auto-Restore | **90%** | Multi-account switch QA & edge-case checks (`10%`) |
+| Batches, People & FCM Push | **88%** | Shared Join Code entry & People UI live; media compression remaining (`12%`) |
+| ALP Office & Excel Tools | **80%** | Tamil i18n sweep & large-sheet speed optimization (`20%`) |
+| Teacher Referrals (`v25`) | **62%** | `schema_v25.sql` DB activation & end-to-end QA (`38%`) |
+| GitHub Release Portal | **80%** | Includes `78%` status & iOS roadmap view; cross-browser mobile QA remaining (`20%`) |
+| In-App Updater & Speed | **68%** | Android 11–15 OEM testing & APK size/speed optimization (`32%`) |
 
-> **Split Summary (`100%` Total Scope):** `75%` Core Features Built (`5 Days`) + `14%` QA & Device Testing + `11%` Performance & Code Optimization.
+> **Split Summary (`100%` Total Scope):** `78%` Core Android Features Built (`5 Days`) + `12%` QA & Device Testing + `10%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
 
 ---
 

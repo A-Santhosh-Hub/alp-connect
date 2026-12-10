@@ -1108,6 +1108,59 @@
     color: var(--brand);
   }
 
+  .bench-chip--ios {
+    border-style: dashed;
+    border-color: #64748b;
+    background: #f8fafc;
+    color: #334155;
+  }
+
+  .ios-status-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.36rem 0.55rem;
+    margin-block-start: 0.5rem;
+    padding-block-start: 0.48rem;
+    border-block-start: 1px dashed var(--divider);
+    font-size: 0.74rem;
+    color: var(--grey);
+    line-height: 1.35;
+  }
+
+  .ios-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.28rem;
+    padding: 0.12rem 0.52rem;
+    border-radius: var(--radius-pill);
+    border: 1px dashed #64748b;
+    background: #f1f5f9;
+    color: #1e293b;
+    font-weight: 800;
+    font-size: 0.71rem;
+    white-space: nowrap;
+  }
+
+  .ios-roadmap-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.9rem;
+    margin-block-end: 0.9rem;
+    padding: 0.62rem 0.85rem;
+    border-radius: 12px;
+    border: 1px dashed #cbd5e1;
+    background: linear-gradient(90deg, #f8fafc, #ffffff);
+    font-size: 0.79rem;
+    color: #334155;
+  }
+
+  .ios-roadmap-bar strong {
+    color: #0f172a;
+  }
+
   .bench-score {
     display: flex;
     align-items: center;
@@ -1158,7 +1211,7 @@
   }
   .seg--5 .seg-fill {
     display: block;
-    inline-size: 78%;
+    inline-size: 88%;
     block-size: 100%;
     border-radius: 999px;
     background: linear-gradient(90deg, #6366f1, #ec4899);
