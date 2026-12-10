@@ -11,16 +11,25 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.19` (`versionCode: 30`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.18`)
-- **Overall Status:** `81%` Core Built (`10%` QA Testing + `9%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.20` (`versionCode: 31`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.19`)
+- **Overall Status:** `82%` Core Built (`9%` QA Testing + `9%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
-- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `19` releases shipped)
+- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `20` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.19 → v2.20`)
+
+| Area | Before (`v2.19`) | After (`v2.20`) |
+| :--- | :--- | :--- |
+| **Multi-Referrer 200-Student Batches** | One permanent referral batch risked mixing different months or excluding Coaches | **Scoped Mentor Batches (`<ZoomBatch> · <Referrer>`)**: inside one 200-person Zoom batch, each **Teacher, Coach, or Admin** gets an isolated sub-batch automatically (`referrer_batch_links`, `schema_v32.sql`) |
+| **Split IDs Range Assignment** | Assigning 5 or 3 IDs out of a 200-ID batch required tapping IDs one by one | New **Split IDs** tab lets Super Admin pick any Teacher / Coach / Admin and enter IDs or ranges (`2626ALPBZ001-005`) for both **Free** IDs and **already-active** students |
 
 ---
 
@@ -139,7 +148,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ---
 
-## Module Completion Status (`81% Core Built · 19% Testing & Optimization · iOS Planned`)
+## Module Completion Status (`82% Core Built · 18% Testing & Optimization · iOS Planned`)
 
 | Module | Completed | Remaining Focus |
 | :--- | :---: | :--- |
@@ -150,7 +159,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 | GitHub Release Portal | **80%** | Includes live build status & iOS roadmap view; cross-browser mobile QA remaining (`20%`) |
 | In-App Updater & Speed | **68%** | Android 11–15 OEM testing & APK size/speed optimization (`32%`) |
 
-> **Split Summary (`100%` Total Scope):** `81%` Core Android Features Built (`5 Days`) + `10%` QA & Device Testing + `9%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
+> **Split Summary (`100%` Total Scope):** `82%` Core Android Features Built (`5 Days`) + `9%` QA & Device Testing + `9%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
 
 ---
 

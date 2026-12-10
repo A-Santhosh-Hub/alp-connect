@@ -1,13 +1,13 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 30,
-  "versionName": "2.19",
+  "versionCode": 31,
+  "versionName": "2.20",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "15.0 MB",
-  "completionPercent": 81,
-  "testingPercent": 10,
+  "completionPercent": 82,
+  "testingPercent": 9,
   "optimizationPercent": 9,
   "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Added direct Teacher-Linked Universal ALP IDs (generate/paste with Referring Teacher), auto-creation of personal Teacher Referral Batches ('Teacher · Students') on student activation, and Batch Info ID upgrade/rejoin controls preserving teacher credit & chats (schema_v31.sql / v2.19 / Build 30)."
+  "notes": "Multi-Referrer 200-Student Batches (Teachers, Coaches & Super Admins): added Split IDs range assignment tool ('2626ALPBZ001-005'), per-Zoom-batch isolated mentor batches ('Batch · Referrer' via referrer_batch_links), Coach referral parity, and Team Workflow PDF guide (schema_v32.sql / v2.20 / Build 31)."
 }
