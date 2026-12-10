@@ -1,8 +1,8 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 26,
-  "versionName": "2.15",
+  "versionCode": 27,
+  "versionName": "2.16",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "14.9 MB",
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Unified WhatsApp-style profile photo resolution across Batch Info members, available Teachers/Students Add Members picker, Message Info read receipts (with timestamps & Role badges), Class List, Reactions, Starred, and By Batch cards (v2.15 / schema_v30.sql)."
+  "notes": "Added lightweight WhatsApp-style inline Emoji & ALP Stickers composer tray (4 emoji categories, Backspace, 12 curated ALP stickers, jumbo short-emoji bubbles, plus (+) Attach menu button) with zero APK asset bloat (v2.16 / Build 27)."
 }
