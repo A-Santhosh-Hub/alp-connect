@@ -11,8 +11,8 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.12` (`versionCode: 23`) — Released `2026-12-09`
-- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.11`)
+- **Latest Release:** `v2.13` (`versionCode: 24`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.12`)
 - **Overall Status:** `75%` Core Built (`14%` QA Testing + `11%` Code & Speed Optimization remaining)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
 - **Zero-Cost Server & Native Stack:**
@@ -20,6 +20,15 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.12 → v2.13`)
+
+| Area | Before (`v2.12`) | After (`v2.13`) |
+| :--- | :--- | :--- |
+| **Multi-Group Access** | Teachers/Admins could view all institute batches or join via code | Only **Super Admin** can join all groups; Admins, Teachers & Coaches cannot join or access other people's groups (`schema_v28.sql`) |
+| **Role Creation Controls** | Fixed batch creation permissions in code | **Super Admin → Batches** live switches toggle group creation **ON / OFF** per role (**Coaches**, **Teachers / Admins**, **Students**, and **All Roles**) |
 
 ---
 

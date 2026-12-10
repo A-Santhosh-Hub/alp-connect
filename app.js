@@ -1,6 +1,6 @@
 const manifestDefaults = {
-  versionCode: 23,
-  versionName: '2.12',
+  versionCode: 24,
+  versionName: '2.13',
   releasedAt: '2026-12-09',
   apkUrl: './ALP-Connect.apk',
   apkSizeMb: '14.9 MB',

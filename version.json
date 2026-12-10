@@ -1,8 +1,8 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 23,
-  "versionName": "2.12",
+  "versionCode": 24,
+  "versionName": "2.13",
   "releasedAt": "2026-12-09",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "14.9 MB",
@@ -17,5 +17,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Clean WhatsApp-style People directory UI with role group headers, full-width names, aligned badges & deduplicated batch summaries."
+  "notes": "Strict group-joining isolation (only Super Admin joins all batches; Admins/Teachers & Coaches stay isolated in their own groups) + Super Admin live ON/OFF toggles for Coach, Teacher, and Student group creation (schema_v28.sql)."
 }
