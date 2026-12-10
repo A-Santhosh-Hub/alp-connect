@@ -1,13 +1,13 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 32,
-  "versionName": "2.21",
+  "versionCode": 33,
+  "versionName": "2.22",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "15.0 MB",
-  "completionPercent": 83,
-  "testingPercent": 8,
+  "completionPercent": 84,
+  "testingPercent": 7,
   "optimizationPercent": 9,
   "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "200-ID Enrollment & Study Groups: first student picking a Referrer auto-creates '<ZoomBatch> · <Teacher>' (teachers can rename anytime), students can switch accidental wrong referrers cleanly from Profile -> Referred by, and Super Admin -> Assign filters Unassigned students by Referrer OR Personal 3-5 Student Coach Study Group with checkboxes -> Next -> pick mentor (schema_v33.sql / v2.21 / Build 32)."
+  "notes": "Public Members Excel UI & Lead Actions: fixed button alignment (no vertical wrapping), balanced 7-column swipeable spreadsheet grid, status filter pills (Waiting / Admitted / No Referrer), 1-tap Copy All Numbers, and Call / WhatsApp / Admit Lead sheet (v2.22 / Build 33)."
 }

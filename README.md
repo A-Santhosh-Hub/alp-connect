@@ -11,16 +11,25 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.21` (`versionCode: 32`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.20`)
-- **Overall Status:** `83%` Core Built (`8%` QA Testing + `9%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.22` (`versionCode: 33`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.21`)
+- **Overall Status:** `84%` Core Built (`7%` QA Testing + `9%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
-- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `21` releases shipped)
+- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `22` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.21 → v2.22`)
+
+| Area | Before (`v2.21`) | After (`v2.22`) |
+| :--- | :--- | :--- |
+| **Public Members Excel UI** | Export buttons squished `Open` vertically and only showed 3 narrow columns | Full-width **Download Excel CSV**, 50/50 **Save Server / Share**, and balanced **7-column swipeable spreadsheet** (`#`, `Name`, `Mobile`, `Status`, `Invited By`, `Joined`, `Batches`) |
+| **Lead Registry Quick Actions** | Tapping a row only copied mobile number with no filter pills or follow-up actions | Added **Waiting / Admitted / No Referrer** filter pills, **Copy All Numbers**, and row tap sheet (**Call**, **WhatsApp**, **Message**, **Admit to Batch**, **Assign Referrer**) |
 
 ---
 
