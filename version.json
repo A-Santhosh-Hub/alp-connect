@@ -1,8 +1,8 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 27,
-  "versionName": "2.16",
+  "versionCode": 28,
+  "versionName": "2.17",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "14.9 MB",
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Added lightweight WhatsApp-style inline Emoji & ALP Stickers composer tray (4 emoji categories, Backspace, 12 curated ALP stickers, jumbo short-emoji bubbles, plus (+) Attach menu button) with zero APK asset bloat (v2.16 / Build 27)."
+  "notes": "Added universal WhatsApp WebPagePreviewView-style OpenGraph thumbnail cards for Instagram, Facebook, X & website links, full *bold*/_italic_/~strike~/`code` text formatting, Schedule Message (inside + Attach with daily repeat & AlarmManager wakeup), and Home Chat Archive folder (v2.17 / Build 28)."
 }

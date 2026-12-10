@@ -11,8 +11,8 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.16` (`versionCode: 27`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.15`)
+- **Latest Release:** `v2.17` (`versionCode: 28`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.16`)
 - **Overall Status:** `78%` Core Built (`12%` QA Testing + `10%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
 - **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
@@ -21,6 +21,16 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.16 → v2.17`)
+
+| Area | Before (`v2.16`) | After (`v2.17`) |
+| :--- | :--- | :--- |
+| **Universal Web & Social Previews** | Only YouTube links displayed preview cards | Any pasted/sent URL (Instagram, Facebook, X, GitHub, websites) fetches OpenGraph title/description/thumbnail + shows live Composer preview (`WebMetaCache`) |
+| **WhatsApp Rich Text Formatting** | `*bold*`, `_italic_`, `~strike~` rendered raw markers | Native WhatsApp parser renders **bold**, *italic*, ~~strikethrough~~, `code` & ```monospace``` cleanly while keeping URLs clickable |
+| **Schedule Message (`+`) & Archive** | No timed/daily message scheduling; no chat Archive folder | `+` Attach opens **Schedule message** (presets, Date/Time picker & daily morning repeat via `AlarmManager`) + long-press **Archive** chats on Home |
 
 ---
 
