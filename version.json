@@ -1,13 +1,13 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 29,
-  "versionName": "2.18",
+  "versionCode": 30,
+  "versionName": "2.19",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "15.0 MB",
-  "completionPercent": 80,
-  "testingPercent": 11,
+  "completionPercent": 81,
+  "testingPercent": 10,
   "optimizationPercent": 9,
   "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Analyzed WhatsApp 2.26.48.74 (+3,052 classes) and added Auto-Saved Message Drafts (Draft: preview on Home Chats), ALP Class Event cards with 1-tap Add to Calendar & Join Link, and Scheduled Messages management inside Batch Info (v2.18 / Build 29)."
+  "notes": "Added direct Teacher-Linked Universal ALP IDs (generate/paste with Referring Teacher), auto-creation of personal Teacher Referral Batches ('Teacher · Students') on student activation, and Batch Info ID upgrade/rejoin controls preserving teacher credit & chats (schema_v31.sql / v2.19 / Build 30)."
 }

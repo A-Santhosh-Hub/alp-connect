@@ -11,16 +11,25 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.18` (`versionCode: 29`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.17`)
-- **Overall Status:** `80%` Core Built (`11%` QA Testing + `9%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.19` (`versionCode: 30`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.18`)
+- **Overall Status:** `81%` Core Built (`10%` QA Testing + `9%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
-- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `18` releases shipped)
+- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `19` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.18 → v2.19`)
+
+| Area | Before (`v2.18`) | After (`v2.19`) |
+| :--- | :--- | :--- |
+| **Teacher-Linked Universal IDs & Auto Batch** | If a student forgot their teacher's name and the teacher didn't track admissions manually, they stayed unlinked in the Zoom batch | **ALP IDs Studio & Excel Paste** now tag a **Referring Teacher** upfront; on student activation, PostgreSQL (`schema_v31.sql`) auto-links the teacher and **auto-creates & joins** their personal **`Teacher · Students`** batch |
+| **Course Upgrades & Rejoin IDs** | Changing IDs for Advanced / Vastu / Rejoins only lived in Users tab without option to rotate out of the previous Zoom prefix batch | Super Admin can change/re-issue Universal IDs directly from **Batch Info → Member Menu**, optionally leaving the old Zoom prefix batch while keeping Teacher Referral & chats intact |
 
 ---
 
@@ -130,7 +139,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ---
 
-## Module Completion Status (`80% Core Built · 20% Testing & Optimization · iOS Planned`)
+## Module Completion Status (`81% Core Built · 19% Testing & Optimization · iOS Planned`)
 
 | Module | Completed | Remaining Focus |
 | :--- | :---: | :--- |
@@ -141,7 +150,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 | GitHub Release Portal | **80%** | Includes live build status & iOS roadmap view; cross-browser mobile QA remaining (`20%`) |
 | In-App Updater & Speed | **68%** | Android 11–15 OEM testing & APK size/speed optimization (`32%`) |
 
-> **Split Summary (`100%` Total Scope):** `80%` Core Android Features Built (`5 Days`) + `11%` QA & Device Testing + `9%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
+> **Split Summary (`100%` Total Scope):** `81%` Core Android Features Built (`5 Days`) + `10%` QA & Device Testing + `9%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
 
 ---
 

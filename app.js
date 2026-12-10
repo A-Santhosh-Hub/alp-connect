@@ -1,10 +1,10 @@
 const manifestDefaults = {
-  versionCode: 29,
-  versionName: '2.18',
+  versionCode: 30,
+  versionName: '2.19',
   releasedAt: '2026-12-10',
   apkUrl: './ALP-Connect.apk',
   apkSizeMb: '15.0 MB',
-  completionPercent: 80,
+  completionPercent: 81,
   buildDays: 5,
 };
 
