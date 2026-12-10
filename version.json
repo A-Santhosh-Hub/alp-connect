@@ -1,13 +1,13 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 31,
-  "versionName": "2.20",
+  "versionCode": 32,
+  "versionName": "2.21",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
   "apkSizeMb": "15.0 MB",
-  "completionPercent": 82,
-  "testingPercent": 9,
+  "completionPercent": 83,
+  "testingPercent": 8,
   "optimizationPercent": 9,
   "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Multi-Referrer 200-Student Batches (Teachers, Coaches & Super Admins): added Split IDs range assignment tool ('2626ALPBZ001-005'), per-Zoom-batch isolated mentor batches ('Batch · Referrer' via referrer_batch_links), Coach referral parity, and Team Workflow PDF guide (schema_v32.sql / v2.20 / Build 31)."
+  "notes": "200-ID Enrollment & Study Groups: first student picking a Referrer auto-creates '<ZoomBatch> · <Teacher>' (teachers can rename anytime), students can switch accidental wrong referrers cleanly from Profile -> Referred by, and Super Admin -> Assign filters Unassigned students by Referrer OR Personal 3-5 Student Coach Study Group with checkboxes -> Next -> pick mentor (schema_v33.sql / v2.21 / Build 32)."
 }
