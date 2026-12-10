@@ -11,16 +11,26 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.17` (`versionCode: 28`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`14.9 MB`, signed for in-place updates over `v2.0 – v2.16`)
-- **Overall Status:** `78%` Core Built (`12%` QA Testing + `10%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.18` (`versionCode: 29`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.17`)
+- **Overall Status:** `80%` Core Built (`11%` QA Testing + `9%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
-- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-09`, `17` releases shipped)
+- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `18` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.17 → v2.18`)
+
+| Area | Before (`v2.17`) | After (`v2.18`) |
+| :--- | :--- | :--- |
+| **Per-Chat Message Drafts (`messagedrafts`)** | Switching away from a chat discarded unsent typed text | Auto-saves typed message drafts per chat locally and shows a green **`Draft:`** preview on Home Chats, Archived Chats & Search (`ChatViewModel.setDraft`) |
+| **ALP Class Events & 1-Tap Calendar (`eventsv2`)** | No dedicated event card; students had to manually copy class dates & meeting links into their calendar | Staff can create **Class events** via `+` Attach (date, time, duration, Meet/Zoom link, notes) with 1-tap **Add to calendar** (`CalendarContract`) & **Join** buttons |
+| **Batch Info Scheduled View (`ScheduledMessagesInfoView`)** | Scheduled messages were only visible when opening the chat window | Added a **Scheduled messages** row with live count & next send time directly inside **Batch Info** |
 
 ---
 
@@ -120,7 +130,7 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 
 ---
 
-## Module Completion Status (`78% Core Built · 22% Testing & Optimization · iOS Planned`)
+## Module Completion Status (`80% Core Built · 20% Testing & Optimization · iOS Planned`)
 
 | Module | Completed | Remaining Focus |
 | :--- | :---: | :--- |
@@ -128,10 +138,10 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 | Batches, People & FCM Push | **88%** | Shared Join Code entry & People UI live; media compression remaining (`12%`) |
 | ALP Office & Excel Tools | **80%** | Tamil i18n sweep & large-sheet speed optimization (`20%`) |
 | Teacher Referrals (`v25`) | **62%** | `schema_v25.sql` DB activation & end-to-end QA (`38%`) |
-| GitHub Release Portal | **80%** | Includes `78%` status & iOS roadmap view; cross-browser mobile QA remaining (`20%`) |
+| GitHub Release Portal | **80%** | Includes live build status & iOS roadmap view; cross-browser mobile QA remaining (`20%`) |
 | In-App Updater & Speed | **68%** | Android 11–15 OEM testing & APK size/speed optimization (`32%`) |
 
-> **Split Summary (`100%` Total Scope):** `78%` Core Android Features Built (`5 Days`) + `12%` QA & Device Testing + `10%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
+> **Split Summary (`100%` Total Scope):** `80%` Core Android Features Built (`5 Days`) + `11%` QA & Device Testing + `9%` Performance & Code Optimization. **Upcoming:** `iOS Port (Not started yet)`.
 
 ---
 

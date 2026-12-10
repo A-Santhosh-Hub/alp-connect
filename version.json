@@ -1,14 +1,14 @@
 {
   "appName": "ALP Connect",
   "packageId": "com.alpastrology.alpconnect",
-  "versionCode": 28,
-  "versionName": "2.17",
+  "versionCode": 29,
+  "versionName": "2.18",
   "releasedAt": "2026-12-10",
   "apkUrl": "./ALP-Connect.apk",
-  "apkSizeMb": "14.9 MB",
-  "completionPercent": 78,
-  "testingPercent": 12,
-  "optimizationPercent": 10,
+  "apkSizeMb": "15.0 MB",
+  "completionPercent": 80,
+  "testingPercent": 11,
+  "optimizationPercent": 9,
   "iosPortStatus": "Planned (Not started yet)",
   "buildDays": 5,
   "startDate": "2026-12-04",
@@ -18,5 +18,5 @@
     "name": "Santhosh A",
     "url": "https://a-santhosh-hub.github.io/in/"
   },
-  "notes": "Added universal WhatsApp WebPagePreviewView-style OpenGraph thumbnail cards for Instagram, Facebook, X & website links, full *bold*/_italic_/~strike~/`code` text formatting, Schedule Message (inside + Attach with daily repeat & AlarmManager wakeup), and Home Chat Archive folder (v2.17 / Build 28)."
+  "notes": "Analyzed WhatsApp 2.26.48.74 (+3,052 classes) and added Auto-Saved Message Drafts (Draft: preview on Home Chats), ALP Class Event cards with 1-tap Add to Calendar & Join Link, and Scheduled Messages management inside Batch Info (v2.18 / Build 29)."
 }
