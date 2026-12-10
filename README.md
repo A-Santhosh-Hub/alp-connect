@@ -11,16 +11,25 @@ Official public download portal, referral launcher (`?ref=`), live app showcase,
 - **GitHub Repository:** https://github.com/A-Santhosh-Hub/alp-connect
 - **Git Clone URL:** `https://github.com/A-Santhosh-Hub/alp-connect.git`
 - **Live Portal URL:** https://a-santhosh-hub.github.io/alp-connect/
-- **Latest Release:** `v2.23` (`versionCode: 34`) — Released `2026-12-10`
-- **APK File:** `./ALP-Connect.apk` (`15.0 MB`, signed for in-place updates over `v2.0 – v2.22`)
-- **Overall Status:** `85%` Core Built (`6%` QA Testing + `9%` Code & Speed Optimization remaining)
+- **Latest Release:** `v2.24` (`versionCode: 35`) — Released `2026-12-10`
+- **APK File:** `./ALP-Connect.apk` (`15.1 MB`, signed for in-place updates over `v2.0 – v2.23`)
+- **Overall Status:** `86%` Core Built (`5%` QA Testing + `9%` Code & Speed Optimization remaining)
 - **iOS Port Status:** `Planned · Not started yet (0%)` — iPhone & iPad expansion planned next after Android launch (shares the same Supabase backend & ALP ID login architecture)
-- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `23` releases shipped)
+- **Build Window:** `5 Days` (`2026-12-04` → `2026-12-10`, `24` releases shipped)
 - **Zero-Cost Server & Native Stack:**
   - **Backend Server:** Supabase (`Auth`, `Postgrest RPC`, `Realtime`, `Storage`) — ₹0 free tier
   - **Android UI:** Native Kotlin, Jetpack Compose, Material 3, Coil
   - **Push & Offline Sync:** Firebase Cloud Messaging (`FCM`), Ktor OkHttp, LocalStore JSON
   - **Security & Hosting:** Android KeyStore (`AES-256 GCM`), `alp-release.jks` signing, GitHub Pages
+
+---
+
+## Before → After Changes (`v2.23 → v2.24`)
+
+| Area | Before (`v2.23`) | After (`v2.24`) |
+| :--- | :--- | :--- |
+| **Assign Studio Layout & Data** | Sticky top controls left half a screen; only showed one mentor badge per row with no coverage stats or export | Fluid single-scroll **Assign Studio** with live coverage progress bar, clickable **Total / Unassigned / Assigned** KPIs, Zoom cohort + dual **Ref** & **Coach / Study Group** chips, **Pick Next 5**, and CSV export |
+| **Excel Sheet & Mentor Workload** | No Excel table view, no Mentor workload summary, and no quick per-student switch actions | 3-way view (**Checklist** · **6-Col Excel Sheet** · **Mentors** with `+ Assign Next 5 Unassigned`) + tap-to-inspect **Student Actions Sheet** |
 
 ---
 
